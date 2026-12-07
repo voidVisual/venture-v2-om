@@ -1,3 +1,12 @@
 .DS_Store
+node_modules/
+.next/
+.next-qa/
+playwright-report/
+test-results/
+qa-before-*.png
+out/
 dist/
+next-env.d.ts
+*.tsbuildinfo
 venture-home.original.html

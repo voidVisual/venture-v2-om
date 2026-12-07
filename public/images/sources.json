@@ -1,0 +1,38 @@
+{
+  "note": "Stock architectural imagery and AI-generated project illustrations used for visual direction. Not photographs of Venture projects.",
+  "images": [
+    {
+      "file": "project-residential-audit.webp",
+      "source": "AI-generated using the built-in image_gen tool",
+      "subject": "Representative residential apartment tower for the structural audit card",
+      "prompts": "docs/project-image-prompts.json"
+    },
+    {
+      "file": "project-industrial-shed.webp",
+      "source": "AI-generated using the built-in image_gen tool",
+      "subject": "Representative industrial steel shed and crane girder for the retrofit card",
+      "prompts": "docs/project-image-prompts.json"
+    },
+    {
+      "file": "architecture-hero.jpg",
+      "photographer": "Fabian Møller",
+      "source": "https://unsplash.com/@fabimoe",
+      "image": "https://images.unsplash.com/photo-1610443382950-ddacc8e66a1d"
+    },
+    {
+      "file": "residential-facade.jpg",
+      "photographer": "Meritt Thomas",
+      "source": "https://unsplash.com/photos/gray-high-rise-building-during-daytime-f_eX7INfCGA"
+    },
+    {
+      "file": "concrete-detail.jpg",
+      "photographer": "Paul Menz",
+      "source": "https://unsplash.com/photos/gray-concrete-building-during-daytime-xBzTODeRy5o"
+    },
+    {
+      "file": "practice-architecture.jpg",
+      "photographer": "Pierre Châtel-Innocenti",
+      "source": "https://unsplash.com/photos/white-concrete-building-BK00-RIxFLc"
+    }
+  ]
+}
